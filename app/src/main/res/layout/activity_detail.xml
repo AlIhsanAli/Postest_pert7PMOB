@@ -43,7 +43,7 @@
             <ImageView
                 android:id="@+id/imgCover"
                 android:layout_width="match_parent"
-                android:layout_height="350dp"
+                android:layout_height="600dp"
                 android:scaleType="fitCenter"
                 android:contentDescription="Book Cover" />
         </androidx.cardview.widget.CardView>
